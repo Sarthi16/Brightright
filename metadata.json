@@ -1,0 +1,5 @@
+{
+  "name": "LocalRate AI Analyzer",
+  "description": "An AI-powered application that analyzes customer reviews to determine fair market rates for products and services in a specific locality. Paste in reviews and let Gemini provide a price analysis.",
+  "requestFramePermissions": []
+}
